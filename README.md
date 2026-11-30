@@ -92,6 +92,8 @@ The slug comes from the session's title (the one Claude Code shows), else its fi
 /plugin install session-archive@lucas-tools
 ```
 
+Skill only (any agent): `npx skills add lucas-saldanha-werneck/session-archive`
+
 Then ask Claude to "archive my sessions". The skill runs the command, then fills in each new digest's TL;DR.
 
 To run it without Claude, on a schedule (optional):
