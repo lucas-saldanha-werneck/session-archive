@@ -2,6 +2,10 @@
 
 Versions are the `version` in `.claude-plugin/plugin.json`. Newest first.
 
+## 0.3.0 (2026-12-06)
+
+- Shorter skill, same behaviour: SKILL.md went from 6,001 to about 3,700 characters. The step list that appeared twice, Prerequisites, Limitations, Troubleshooting and Examples are merged into the steps or gone. The command is unchanged.
+
 ## 0.2.7 (2026-11-13)
 
 - Skill: add version and tags, a Purpose section, Prerequisites, Limitations and Troubleshooting; third-person description; SkillEvaluator badges in the README.
